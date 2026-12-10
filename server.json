@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zentinelll/zentinel-mcp",
+  "title": "Zentinel Security",
+  "description": "Pull verified pentest findings, apply fixes, and trigger retests from AI coding agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://zentinel.dev/docs/mcp",
+  "repository": {
+    "url": "https://github.com/zentinelll/zentinel-mcp",
+    "source": "github",
+    "id": "1490622547"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.zentinel.dev/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your scoped Zentinel API key (Bearer ztl_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

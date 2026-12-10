@@ -1,0 +1,48 @@
+{
+  "name": "zentinel-mcp",
+  "mcpName": "io.github.zentinelll/zentinel-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for Zentinel: pull human-verified pentest findings, apply fixes in Claude Code / Cursor / Codex, and request retests.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "zentinel-mcp": "./bin/zentinel-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "glama.json",
+    "SECURITY.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/zentinel-mcp.mjs",
+    "test": "node ./test/smoke.test.mjs"
+  },
+  "homepage": "https://zentinel.dev/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zentinelll/zentinel-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zentinelll/zentinel-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "security",
+    "penetration-testing",
+    "appsec",
+    "ptaas",
+    "soc2",
+    "claude-code",
+    "cursor",
+    "codex",
+    "zentinel"
+  ]
+}
