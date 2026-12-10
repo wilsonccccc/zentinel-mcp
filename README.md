@@ -3,6 +3,8 @@
 [![Zentinel MCP server](https://glama.ai/mcp/servers/zentinelll/zentinel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zentinelll/zentinel-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.zentinelll%2Fzentinel--mcp-1D3451)](https://registry.modelcontextprotocol.io)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zentinelll-zentinel-mcp-b07ef913/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zentinelll-zentinel-mcp-b07ef913)
+
 
 Connect **Claude Code**, **Cursor**, **Codex**, **VS Code + Copilot**, **Windsurf**, **OpenCode**, **Cline**, or **JetBrains** to [Zentinel](https://zentinel.dev) — human-verified penetration testing for web apps, APIs, mobile/desktop apps, and AI agents / MCP servers delivered in 48 hours.
 
